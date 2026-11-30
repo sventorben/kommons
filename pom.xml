@@ -62,7 +62,7 @@
              floating 'latest'/'nightly' tags - by tag. -->
         <keycloak.image.pin>26.7.2@sha256:9d1f1b2b7261ff53c66cb1092dfcdc34a5fb77e81f9e6a6e75b8b6a795de8067</keycloak.image.pin>
 
-        <version.mockito>5.24.0</version.mockito>
+        <version.mockito>5.25.0</version.mockito>
         <version.testcontainers>1.21.4</version.testcontainers>
     </properties>
 
